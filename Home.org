@@ -1,6 +1,6 @@
-* Getting Started
+** Getting Started
 
-* TODO
+** TODO
  - [ ] Reviews
  - [ ] Mechanical Turk interface
  - [ ] UI to create workflows
